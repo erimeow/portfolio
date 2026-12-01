@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light;
+  --paper: #fafaf7;
+  --ink: #202a35;
+  --secondary: #495461;
+  --accent: #234bc1;
+  --accent-hover: #153487;
+  --rule: #bac1c7;
+  --wash: #eef1f7;
+  --on-accent: #fff;
+  --heading-font: Georgia, serif;
+  --body-font: 'Segoe UI', sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151a21;
+  --ink: #eff1f5;
+  --secondary: #c2c8d2;
+  --accent: #a9bcff;
+  --accent-hover: #d4dfff;
+  --rule: #48505e;
+  --wash: #202938;
+  --on-accent: #141e37;
+}
